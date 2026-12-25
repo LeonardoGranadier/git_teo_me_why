@@ -10,8 +10,8 @@ git log -> mostra todo o historico de commit
 2. iniciar o git do diretorio criado (git init .)
 3. edita ou cria arquivos
 4. git status
-5. git add <nome arquivo>
-6. git status
+5. git add <nome arquivo> {exemplo .. txt .. clear}
+6. git status {status}
 7. git commit -m "mensagem"
 8. git status
 9. volta para o passpo 3.
