@@ -1,2 +1,7 @@
-Esse arquivo contém comandos
-secundarios
+Esse arquivo contém Informações
+
+- Primeiro comando
+- Segundo comando
+
+# Comandos mais generico
+- comandos estranhos
