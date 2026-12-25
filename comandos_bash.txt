@@ -1,3 +1,5 @@
 ls -> Lista arquivos
 cd -> move entre diretorios
 pwd -> mostra o diretorio
+cat -> exibe conteúdo do arquivo
+rm -> remove arquivo ou diretorio
