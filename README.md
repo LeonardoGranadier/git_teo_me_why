@@ -4,6 +4,9 @@
 
 ## Fluxo de trabalho Git local
 
+Alem do Youtube tem o site ..
+[temomewhy.org](https://teomewhy.org/schedule)
+
 01. git checkout -b <nova-branch>
 02. cria ou atualiza arquivos
 03. git status
